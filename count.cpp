@@ -1,0 +1,1 @@
+#include <iostream>\n\nint main() {\n    for (int i = 1; i <= 1000; i++) {\n        std::cout << i << "\n";\n    }\n    return 0;\n}\n
